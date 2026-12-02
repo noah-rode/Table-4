@@ -138,6 +138,15 @@ bwa mem -t 10 /storehouse/visitor/reference/GCF_016746395.2_Prin_Dsim_3.1_genomi
 done
 ```
 
+## Protein coding
+```
+SNPs: 194165 in populations: pop1
+Transcripts with a SNP in their coding sequence: 16177
+pop1       67639 codons changed: 52311 synonymous, 15284 missense, 5 stop gained, 31 stop lost, 8 start lost
+            7827 of 16177 transcripts have a changed protein (3706 genes)
+Wrote protein_changes.tsv, protein_summary.tsv and proteins.fa
+```
+
 
 
 
